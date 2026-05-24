@@ -225,7 +225,8 @@ myStartupHook = do
 q ~? x = fmap (x `L.isInfixOf`) q
 
 myManageHook = composeAll
-    [ className =? "Tk"         --> doFloat -- gui development (python)
+    [ className =? "feh"        --> doFloat
+    , className =? "Tk"         --> doFloat -- gui development (python)
     , className =? "TkFDialog"  --> doFloat -- ^^
     , className ~? "App"        --> doFloat -- gui development (java)
     ]

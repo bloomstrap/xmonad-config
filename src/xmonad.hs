@@ -214,7 +214,6 @@ myXmobarPP = def
 --
 myStartupHook :: X ()
 myStartupHook = do
-    spawn "gentoo-pipewire-launcher"
     spawnOnce "feh-wallpaper"
 
 --
